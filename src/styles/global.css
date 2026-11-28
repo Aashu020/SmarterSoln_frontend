@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #eef1f4;
+  --surface: #ffffff;
+  --ink: #16212b;
+  --muted: #5f6d7a;
+  --line: #d9e0e6;
+  --nav: #12303d;
+  --nav-ink: #c9dbe3;
+  --primary: #0e6e8c;
+  --primary-ink: #ffffff;
+  --alert: #b4381a;
+  --alert-bg: #fbe9e3;
+  --progress: #8a5a00;
+  --progress-bg: #fcf0d4;
+  --done: #1f6b45;
+  --done-bg: #dff3e7;
+  --radius: 8px;
+}
