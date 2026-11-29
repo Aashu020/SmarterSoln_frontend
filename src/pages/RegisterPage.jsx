@@ -90,8 +90,8 @@ export default function RegisterPage() {
     <div className="relative flex min-h-screen items-center justify-center overflow-hidden bg-kumo-fill px-4 py-10">
 
       {/* Background decoration */}
-      <div className="pointer-events-none absolute -left-32 -top-32 h-96 w-96 rounded-full border border-kumo-line opacity-60" />
-      <div className="pointer-events-none absolute -bottom-40 -right-32 h-[450px] w-[450px] rounded-full border border-kumo-line opacity-60" />
+      <div className="pointer-events-none absolute -left-32 -top-32 w-[250px] h-[250px] md:h-96 md:w-96 rounded-full border border-kumo-line opacity-60" />
+      <div className="pointer-events-none absolute -bottom-40 -right-32 w-[250px] h-[250px] md:h-[450px] md:w-[450px] rounded-full border border-kumo-line opacity-60" />
 
       <div className="relative z-10 w-full max-w-md">
 
