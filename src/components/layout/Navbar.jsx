@@ -16,11 +16,10 @@ export default function Navbar() {
   };
 
   return (
-    <div className="min-h-screen bg-kumo-fill">
-
-      {/* Top Navbar */}
-      <header className="sticky z-50 border-b border-kumo-line bg-kumo-base/95 backdrop-blur-md">
-        <div className="mx-auto flex h-16 max-w-[1600px] items-center justify-between px-4 sm:px-6 lg:px-8">
+    <div className="min-h-screen bg-kumo-fill pt-16">
+      {/* Fixed Top Navbar */}
+      <header className="fixed left-0 right-0 top-0 z-50 h-16 border-b border-kumo-line bg-kumo-base/95 backdrop-blur-md">
+        <div className="mx-auto flex h-full max-w-[1600px] items-center justify-between px-4 sm:px-6 lg:px-8">
 
           {/* Brand */}
           <div className="flex min-w-0 items-center gap-3">
@@ -49,7 +48,7 @@ export default function Navbar() {
             </div>
           </div>
 
-            {/* Profile Dropdown */}
+          {/* Profile Dropdown */}
           <div
             className="relative"
             onMouseEnter={() => setShowProfile(true)}
